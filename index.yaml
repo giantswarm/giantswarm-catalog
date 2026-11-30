@@ -82062,6 +82062,38 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/coredns-extensions-0.1.1.tgz
     version: 0.1.1
+  credential-api:
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/credential-api/issues
+      io.giantswarm.application.audience: customers
+      io.giantswarm.application.managed: "true"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/credential-api-0.1.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/credential-api/refs/tags/v0.1.0/README.md
+      io.giantswarm.application.team: bumblebee
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/credential-api/refs/tags/v0.1.0/helm/credential-api/values.schema.json
+    apiVersion: v2
+    appVersion: 0.1.0
+    created: "2026-11-30T12:30:01.425721303Z"
+    description: Person-bound credential submission and write-only Secret provisioning
+    digest: 2f59a39c1eaab1f9e91434565c006c0d265a63afd3fe4bc3080f4fcfeb53e0c6
+    home: https://github.com/giantswarm/credential-api
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    keywords:
+    - credentials
+    - agent-platform
+    maintainers:
+    - email: team-bumblebee@giantswarm.io
+      name: Giant Swarm
+    name: credential-api
+    sources:
+    - https://github.com/giantswarm/credential-api
+    type: application
+    urls:
+    - https://giantswarm.github.io/giantswarm-catalog/credential-api-0.1.0.tgz
+    version: 0.1.0
   csi-driver-nfs:
   - annotations:
       application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/csi-driver-nfs-1.3.0.tgz-meta/main.yaml
@@ -283926,4 +283958,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-11-30T12:02:45.440582044Z"
+generated: "2026-11-30T12:30:01.424550976Z"
