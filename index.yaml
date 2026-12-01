@@ -273735,6 +273735,35 @@ entries:
           url: https://github.com/giantswarm/skill-manager/issues
       io.giantswarm.application.audience: all
       io.giantswarm.application.managed: "true"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/skill-manager-0.5.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/skill-manager/refs/tags/v0.5.0/README.md
+      io.giantswarm.application.team: bumblebee
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/skill-manager/refs/tags/v0.5.0/helm/skill-manager/values.schema.json
+    apiVersion: v2
+    appVersion: 0.5.0
+    created: "2026-12-01T15:25:55.193679516Z"
+    description: Owns the Agent Platform's skill sources, lists their skills and pins
+      skills and plugins to commits, as one MCP server behind muster and a REST API
+    digest: 16570b124d3af8090822fba2b300dee31ebb4df6db570eeaf66c6f25e64a37b0
+    home: https://github.com/giantswarm/skill-manager
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    keywords:
+    - mcp
+    - skills
+    - agent-platform
+    name: skill-manager
+    sources:
+    - https://github.com/giantswarm/skill-manager
+    urls:
+    - https://giantswarm.github.io/giantswarm-catalog/skill-manager-0.5.0.tgz
+    version: 0.5.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/skill-manager/issues
+      io.giantswarm.application.audience: all
+      io.giantswarm.application.managed: "true"
       io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/skill-manager-0.4.7.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/skill-manager/refs/tags/v0.4.7/README.md
       io.giantswarm.application.team: bumblebee
@@ -286072,4 +286101,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-01T15:25:12.163081961Z"
+generated: "2026-12-01T15:25:55.189992986Z"
