@@ -243447,10 +243447,10 @@ entries:
       io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/muster/refs/tags/v5.67.0/helm/muster-crds/values.schema.json
     apiVersion: v2
     appVersion: 5.67.0
-    created: "2026-12-01T13:28:39.107391279Z"
+    created: "2026-12-01T14:51:41.866280055Z"
     description: CRD-only chart for muster - ships the MCPServer, Workflow, WorkflowExecution,
       Procedure and ProcedureRun CustomResourceDefinitions
-    digest: 56ba88a5f410e731a11d729c978da6782ddc0d9efbff404f7aaf382fa46e4911
+    digest: 32416ddbd06471fe698ea9cd507af0701b072dd3ac6c3cdfcd84c0496a6c5481
     home: https://github.com/giantswarm/muster
     icon: https://s.giantswarm.io/app-icons/muster/1/light.svg
     keywords:
@@ -285870,4 +285870,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-01T14:18:48.550304917Z"
+generated: "2026-12-01T14:51:41.864439237Z"
