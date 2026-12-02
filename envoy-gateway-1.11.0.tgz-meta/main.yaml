@@ -1,0 +1,14 @@
+annotations:
+  application.giantswarm.io/audience: all
+  application.giantswarm.io/managed: 'true'
+  application.giantswarm.io/team: cabbage
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/envoy-gateway-app/issues\n\
+    - name: Upstream project\n  url: https://github.com/envoyproxy/gateway\n"
+chartApiVersion: v2
+chartFile: envoy-gateway-1.11.0.tgz
+dateCreated: '2026-12-02T08:05:22.300983Z'
+digest: 51374b04320aa917f2e8615068e217bfccee5a5d428dd42e052c984b2ea5c83c
+home: https://github.com/giantswarm/envoy-gateway-app
+icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
