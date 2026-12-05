@@ -1,0 +1,13 @@
+annotations:
+  application.giantswarm.io/audience: giantswarm
+  application.giantswarm.io/managed: 'false'
+  application.giantswarm.io/team: honeybadger
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/search-mcp/issues\n"
+chartApiVersion: v2
+chartFile: search-mcp-1.0.16.tgz
+dateCreated: '2026-12-05T05:11:58.482251Z'
+digest: d2a61c992aef59036f04db2defd13dc1e0dbf2f76fcb31831d857739ecea4810
+home: https://github.com/giantswarm/search-mcp
+icon: https://s.giantswarm.io/app-icons/search-mcp/1/light.svg
