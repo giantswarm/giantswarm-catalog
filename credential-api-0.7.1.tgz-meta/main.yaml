@@ -1,0 +1,13 @@
+annotations:
+  application.giantswarm.io/audience: customers
+  application.giantswarm.io/managed: 'true'
+  application.giantswarm.io/team: bumblebee
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/credential-api/issues\n"
+chartApiVersion: v2
+chartFile: credential-api-0.7.1.tgz
+dateCreated: '2026-12-05T05:11:13.751682Z'
+digest: 7ed35666c4d195c2b092d3a774db81349e7e8bca8a5358ebc4fb12ef932d0820
+home: https://github.com/giantswarm/credential-api
+icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
