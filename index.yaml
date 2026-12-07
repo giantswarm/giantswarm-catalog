@@ -61024,25 +61024,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/auth-bundle-0.1.3.tgz
     version: 0.1.3
-  - annotations:
-      application.giantswarm.io/app-type: bundle
-      application.giantswarm.io/in-cluster-app: "true"
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/auth-bundle-0.1.2.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/auth-bundle-0.1.2.tgz-meta/README.md
-      application.giantswarm.io/team: bigmac
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/auth-bundle-0.1.2.tgz-meta/values.schema.json
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v2
-    created: "2023-12-05T10:39:52.416859987Z"
-    description: A Helm chart for Giant Swarm's collection of auth tools.
-    digest: 86a5c72a8fda5a00c0b72bdb9b800aa687e03f3ba61180dda8e604c8fc6c076a
-    home: https://github.com/giantswarm/auth-bundle
-    name: auth-bundle
-    sources:
-    - https://github.com/giantswarm/auth-bundle
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/auth-bundle-0.1.2.tgz
-    version: 0.1.2
   aws-cloud-controller-manager-app:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -75282,40 +75263,6 @@ entries:
     - https://giantswarm.github.io/giantswarm-catalog/cert-manager-app-3.7.0.tgz
     version: 3.7.0
   - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/cert-manager-app-3.6.1.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/cert-manager-app-3.6.1.tgz-meta/README.md
-      application.giantswarm.io/team: bigmac
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/cert-manager-app-3.6.1.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: v1.12.4
-    created: "2023-12-06T14:58:03.483683442Z"
-    dependencies:
-    - alias: giantSwarmClusterIssuer
-      name: cert-manager-giantswarm-clusterissuer
-      repository: ""
-      version: 2.0.0
-    - condition: giantswarmNetworkPolicy.enabled
-      name: cert-manager-giantswarm-netpol
-      repository: ""
-      version: 0.1.0
-    - condition: ciliumNetworkPolicy.enabled
-      name: cert-manager-giantswarm-ciliumnetworkpolicies
-      repository: ""
-      version: 0.1.0
-    description: Simplifies the process of obtaining, renewing and using certificates.
-    digest: 3078eb7faaff2b1ed58d12f56b266b3d3ac9f94e9ddd073de61830b11b7039cf
-    home: https://github.com/giantswarm/cert-manager-app
-    icon: https://s.giantswarm.io/app-icons/cert-manager/1/light.svg
-    kubeVersion: '>=1.22.0-0'
-    maintainers:
-    - name: Bigmac
-    name: cert-manager-app
-    sources:
-    - https://github.com/cert-manager/cert-manager
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/cert-manager-app-3.6.1.tgz
-    version: 3.6.1
-  - annotations:
       application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/cert-manager-app-2.25.3.tgz-meta/main.yaml
       application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/cert-manager-app-2.25.3.tgz-meta/README.md
       application.giantswarm.io/team: team-bigmac
@@ -75338,29 +75285,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/cert-manager-app-2.25.3.tgz
     version: 2.25.3
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/cert-manager-app-2.25.2.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/cert-manager-app-2.25.2.tgz-meta/README.md
-      application.giantswarm.io/team: team-bigmac
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/cert-manager-app-2.25.2.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 1.12.4
-    created: "2023-12-05T15:38:47.526263822Z"
-    dependencies:
-    - name: cert-manager-giantswarm-clusterissuer
-      repository: ""
-      version: 1.2.0
-    description: Simplifies the process of obtaining, renewing and using certificates.
-    digest: 18a01525660e70c4c70cc4d95f5027d330a507df3963f4f409a727f186ae2fc3
-    home: https://github.com/giantswarm/cert-manager-app
-    icon: https://s.giantswarm.io/app-icons/cert-manager/1/light.svg
-    kubeVersion: '>=1.20.0-0'
-    name: cert-manager-app
-    sources:
-    - https://github.com/cert-manager/cert-manager
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/cert-manager-app-2.25.2.tgz
-    version: 2.25.2
   cert-manager-bundle:
   - annotations:
       application.giantswarm.io/app-type: bundle
@@ -83338,22 +83262,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/coredns-app-1.21.0.tgz
     version: 1.21.0
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/coredns-app-1.20.0.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/coredns-app-1.20.0.tgz-meta/README.md
-      application.giantswarm.io/team: cabbage
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/coredns-app-1.20.0.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 1.11.1
-    created: "2023-12-06T13:43:15.889024742Z"
-    description: A Helm chart for CoreDNS
-    digest: 4db838a9f3567302c17ae22c35530143cb8a689f0d351831b4c549fc97cb9654
-    home: https://github.com/giantswarm/coredns-app
-    icon: https://s.giantswarm.io/app-icons/coredns/1/dark.svg
-    name: coredns-app
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/coredns-app-1.20.0.tgz
-    version: 1.20.0
   coredns-extensions:
   - annotations:
       io.giantswarm.application.audience: all
@@ -93473,43 +93381,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/dex-app-1.42.4.tgz
     version: 1.42.4
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/dex-app-1.42.3.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/dex-app-1.42.3.tgz-meta/README.md
-      application.giantswarm.io/team: bigmac
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/dex-app-1.42.3.tgz-meta/values.schema.json
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v2
-    appVersion: 1.42.3
-    created: "2023-12-06T15:33:56.836541143Z"
-    description: OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable
-      connectors
-    digest: f340d7c6745b2af88fbef58b4b0d42e30749f17469cb4aee62cdea783fa017f9
-    home: https://github.com/giantswarm/dex-app
-    icon: https://s.giantswarm.io/app-icons/dex/2/icon_light.svg
-    keywords:
-    - authentication
-    - oidc
-    maintainers:
-    - email: Kevin.Fox@pnnl.gov
-      name: kfox1111
-    - email: shane.starcher@gmail.com
-      name: sstarcher
-    - email: pete.brown@powerhrg.com
-      name: rendhalver
-    - email: vi7alya@gmail.com
-      name: vi7
-    - email: aaron@roydhouse.com
-      name: Aaron Roydhouse
-    - email: nbadger@mintel.com
-      name: Nick Badger
-    name: dex-app
-    sources:
-    - https://github.com/dexidp/dex/
-    - https://github.com/mintel/dex-k8s-authenticator
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/dex-app-1.42.3.tgz
-    version: 1.42.3
   dicebear:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -95109,22 +94980,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/exception-recommender-0.0.7.tgz
     version: 0.0.7
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/exception-recommender-0.0.6.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/exception-recommender-0.0.6.tgz-meta/README.md
-      application.giantswarm.io/team: shield
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/exception-recommender-0.0.6.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 0.0.1
-    created: "2023-12-05T12:45:01.875065999Z"
-    description: A Helm chart for exception-recommender, which creates PolicyExceptionDrafts
-      from Kyverno's PolicyReport results.
-    digest: 41e33898c3915b67fd44c203cf948cd00672d01feb14023ae5336f34442ecc85
-    home: https://github.com/giantswarm/exception-recommender
-    name: exception-recommender
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/exception-recommender-0.0.6.tgz
-    version: 0.0.6
   external-dns-app:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -129468,33 +129323,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/grafana-2.7.1.tgz
     version: 2.7.1
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/grafana-2.7.0.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/grafana-2.7.0.tgz-meta/README.md
-      application.giantswarm.io/team: atlas
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/grafana-2.7.0.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 10.2.2
-    created: "2023-12-04T07:53:46.442745346Z"
-    dependencies:
-    - name: grafana
-      repository: https://grafana.github.io/helm-charts
-      version: 7.0.11
-    description: The leading tool for querying and visualizing time series and metrics.
-    digest: 8329351d2a9725efff4db99b32b1e8127f858fecc1819627c0311b743b36785d
-    home: https://github.com/giantswarm/grafana-app
-    icon: https://s.giantswarm.io/app-icons/grafana/1/light.svg
-    kubeVersion: ^1.8.0-0
-    maintainers:
-    - email: team-atlas@giantswarm.io
-      name: giantswarm/team-atlas
-    name: grafana
-    sources:
-    - https://github.com/grafana/helm-charts/tree/main/charts/grafana
-    type: application
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/grafana-2.7.0.tgz
-    version: 2.7.0
   grafana-agent:
   - annotations:
       application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/grafana-agent-0.4.6.tgz-meta/main.yaml
@@ -133718,30 +133546,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/ingress-nginx-3.4.0.tgz
     version: 3.4.0
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/ingress-nginx-3.3.1.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/ingress-nginx-3.3.1.tgz-meta/README.md
-      application.giantswarm.io/team: team-cabbage
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/ingress-nginx-3.3.1.tgz-meta/values.schema.json
-      ui.giantswarm.io/logo: https://s.giantswarm.io/app-icons/ingress-nginx/2/logo_dark.svg
-    apiVersion: v2
-    appVersion: 1.9.4
-    created: "2023-12-05T09:57:36.876529195Z"
-    description: Ingress controller for Kubernetes using NGINX as a reverse proxy
-      and load balancer
-    digest: e59694d157471cfdf5ca4fe30d39ceb83c6d7790d91d8a6f2f82ad2d92f9b2c7
-    home: https://github.com/giantswarm/ingress-nginx-app
-    icon: https://s.giantswarm.io/app-icons/ingress-nginx/2/icon_dark.svg
-    keywords:
-    - ingress
-    - nginx
-    kubeVersion: '>=1.20.0-0'
-    name: ingress-nginx
-    sources:
-    - https://github.com/kubernetes/ingress-nginx
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/ingress-nginx-3.3.1.tgz
-    version: 3.3.1
   inspektor-gadget:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -163104,39 +162908,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/kong-app-3.6.1.tgz
     version: 3.6.1
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/kong-app-3.6.0.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/kong-app-3.6.0.tgz-meta/README.md
-      application.giantswarm.io/team: team-cabbage
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/kong-app-3.6.0.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 3.5.0
-    created: "2023-12-07T10:26:58.394190782Z"
-    dependencies:
-    - condition: postgresql.enabled
-      name: postgresql
-      repository: https://charts.bitnami.com/bitnami
-      version: 11.9.13
-    - name: kubectl-apply-job
-      repository: https://giantswarm.github.io/giantswarm-playground-catalog
-      version: 0.6.0
-    description: The Cloud-Native Ingress and API-management
-    digest: a22b71763727f7726e3ac1a19d6dfec36d01a794908a249689723f3cdb1e4c51
-    home: https://github.com/giantswarm/kong-app
-    icon: https://s.giantswarm.io/app-icons/kong/1/light.svg
-    kubeVersion: '>=1.22.0-0'
-    maintainers:
-    - email: harry@konghq.com
-      name: hbagdi
-    - email: traines@konghq.com
-      name: rainest
-    name: kong-app
-    sources:
-    - https://konghq.com/
-    - https://github.com/Kong/charts/tree/main/charts/kong
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/kong-app-3.6.0.tgz
-    version: 3.6.0
   kube-prometheus-stack:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -164162,32 +163933,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/kube-prometheus-stack-8.1.0.tgz
     version: 8.1.0
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/kube-prometheus-stack-8.0.0.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/kube-prometheus-stack-8.0.0.tgz-meta/README.md
-      application.giantswarm.io/team: atlas
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/kube-prometheus-stack-8.0.0.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: v0.68.0
-    created: "2023-12-05T20:31:08.060739595Z"
-    dependencies:
-    - name: kube-prometheus-stack
-      repository: https://prometheus-community.github.io/helm-charts
-      version: 55.0.0
-    description: Giant Swarm's Prometheus Operator Deployment
-    digest: c22d0a60af6056e02335b58ad6d374a183231571c33ea11bb77a369a2ff1ceb6
-    home: https://github.com/giantswarm/kube-prometheus-stack-app
-    icon: https://s.giantswarm.io/app-icons/prometheus-operator/2/light.svg
-    kubeVersion: '>=1.19.0-0'
-    maintainers:
-    - email: team-atlas@giantswarm.io
-      name: giantswarm/team-atlas
-    name: kube-prometheus-stack
-    sources:
-    - https://github.com/prometheus-community/helm-charts/tree/main/charts/kube-prometheus-stack
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/kube-prometheus-stack-8.0.0.tgz
-    version: 8.0.0
   kubeedge-cloudcore:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -166441,41 +166186,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/kyverno-0.17.0.tgz
     version: 0.17.0
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/kyverno-0.16.4.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/kyverno-0.16.4.tgz-meta/README.md
-      application.giantswarm.io/team: shield
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/kyverno-0.16.4.tgz-meta/values.schema.json
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v2
-    appVersion: v1.10.2
-    created: "2023-12-06T15:54:38.78346244Z"
-    dependencies:
-    - name: policy-reporter
-      repository: ""
-      version: 2.19.4
-    - name: kyverno
-      repository: ""
-      version: 3.0.3
-    description: 'Kyverno is a policy engine designed for Kubernetes. It can validate,
-      mutate, and generate configurations using admission controls and background
-      scans. Kyverno policies are Kubernetes resources and do not require learning
-      a new language. '
-    digest: 4d1c6c2d813cd50a3f4516f85a3c1ad32c5bd84ca91db8b2533b5aeb5a2441d4
-    home: https://github.com/giantswarm/kyverno-app
-    icon: https://s.giantswarm.io/app-icons/kyverno/1/light.svg
-    keywords:
-    - kubernetes
-    - policy agent
-    - validating webhook
-    - admissions controller
-    name: kyverno
-    sources:
-    - https://github.com/kyverno/kyverno
-    type: application
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/kyverno-0.16.4.tgz
-    version: 0.16.4
   kyverno-crds:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -167766,34 +167476,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/kyverno-policies-0.21.0.tgz
     version: 0.21.0
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/kyverno-policies-0.20.2.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/kyverno-policies-0.20.2.tgz-meta/README.md
-      application.giantswarm.io/team: shield
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/kyverno-policies-0.20.2.tgz-meta/values.schema.json
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v2
-    appVersion: v1.7.5
-    created: "2023-12-06T12:49:33.436117833Z"
-    dependencies:
-    - name: kyverno-policies
-      repository: ""
-      version: 3.0.4
-    description: 'Kubernetes Pod Security Standards implemented as Kyverno policies '
-    digest: 9138d807efa09ff3432f88ce60df0b9f97f5b6e2ccb6f460f1d54aa69aad5373
-    home: https://github.com/giantswarm/kyverno-policies
-    icon: https://s.giantswarm.io/app-icons/kyverno/1/light.svg
-    keywords:
-    - kubernetes
-    - policy agent
-    - validating webhook
-    - admissions controller
-    name: kyverno-policies
-    sources:
-    - https://github.com/giantswarm/kyverno-policies
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/kyverno-policies-0.20.2.tgz
-    version: 0.20.2
   kyverno-policy-operator:
   - annotations:
       io.giantswarm.application.audience: all
@@ -170261,34 +169943,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/loki-0.14.6.tgz
     version: 0.14.6
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/loki-0.14.5.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/loki-0.14.5.tgz-meta/README.md
-      application.giantswarm.io/team: atlas
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/loki-0.14.5.tgz-meta/values.schema.json
-      ui.giantswarm.io/logo: https://s.giantswarm.io/app-icons/grafana-loki/2/dark.svg
-    apiVersion: v2
-    appVersion: 2.9.3
-    created: "2023-12-04T11:19:28.895696555Z"
-    dependencies:
-    - condition: loki.enabled
-      name: loki
-      repository: https://grafana.github.io/helm-charts
-      version: 5.39.0
-    description: Helm chart for Grafana Loki in simple, scalable mode
-    digest: f7cdadcf60616f34ade359a4e5939fb3f9ef2dd4f944ac16f2c6e2371d808ec8
-    home: https://github.com/giantswarm/loki-app
-    icon: https://s.giantswarm.io/app-icons/loki-stack/1/dark.svg
-    maintainers:
-    - email: team-atlas@giantswarm.io
-      name: giantswarm/team-atlas
-    name: loki
-    sources:
-    - https://github.com/giantswarm/loki-app
-    type: application
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/loki-0.14.5.tgz
-    version: 0.14.5
   marge:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -273685,31 +273339,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/prometheus-operator-crd-9.0.0.tgz
     version: 9.0.0
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/prometheus-operator-crd-8.0.0.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/prometheus-operator-crd-8.0.0.tgz-meta/README.md
-      application.giantswarm.io/team: atlas
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/prometheus-operator-crd-8.0.0.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 0.68.0
-    created: "2023-12-05T14:49:38.278925339Z"
-    dependencies:
-    - name: prometheus-operator-crds
-      repository: https://prometheus-community.github.io/helm-charts
-      version: 8.0.1
-    description: kube-prometheus-stack CustomResourceDefinitions.
-    digest: 4bde233a0f409eda17c26959319dce517ed02e1b7eba49c41d96ead43f43a56c
-    home: https://github.com/giantswarm/prometheus-operator-crd
-    icon: https://s.giantswarm.io/app-icons/prometheus-operator/2/light.svg
-    kubeVersion: '>=1.19.0-0'
-    name: prometheus-operator-crd
-    sources:
-    - https://github.com/prometheus-community/helm-charts
-    - https://github.com/prometheus-operator/kube-prometheus
-    type: application
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/prometheus-operator-crd-8.0.0.tgz
-    version: 8.0.0
   promtail:
   - annotations:
       application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/promtail-1.5.4.tgz-meta/main.yaml
@@ -273903,38 +273532,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/promtail-1.4.2.tgz
     version: 1.4.2
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/promtail-1.4.1.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/promtail-1.4.1.tgz-meta/README.md
-      application.giantswarm.io/team: atlas
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/promtail-1.4.1.tgz-meta/values.schema.json
-      ui.giantswarm.io/logo: https://s.giantswarm.io/app-icons/grafana-loki/2/dark.svg
-    apiVersion: v2
-    appVersion: 2.9.1
-    created: "2023-12-05T12:05:09.748060363Z"
-    dependencies:
-    - name: promtail
-      repository: https://grafana.github.io/helm-charts
-      version: 6.15.3
-    description: Promtail is an agent which ships the contents of local logs to a
-      Loki instance
-    digest: b6b8b1b94041f78c39a75fb75659589e2b1630bef86c7dfe96983c60b8c33e0d
-    home: https://github.com/giantswarm/promtail-app
-    icon: https://s.giantswarm.io/app-icons/loki-stack/1/dark.svg
-    maintainers:
-    - email: team-atlas@giantswarm.io
-      name: giantswarm/team-atlas
-    name: promtail
-    sources:
-    - https://github.com/grafana/loki
-    - https://grafana.com/oss/loki/
-    - https://grafana.com/docs/loki/latest/
-    - https://github.com/giantswarm/grafana-helm-charts-upstream
-    - https://github.com/grafana/helm-charts/tree/main/charts/promtail
-    type: application
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/promtail-1.4.1.tgz
-    version: 1.4.1
   rancher-fleet:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -277756,26 +277353,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/security-bundle-0.19.3.tgz
     version: 0.19.3
-  - annotations:
-      application.giantswarm.io/app-type: bundle
-      application.giantswarm.io/in-cluster-app: "true"
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/security-bundle-0.19.2.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/security-bundle-0.19.2.tgz-meta/README.md
-      application.giantswarm.io/team: shield
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/security-bundle-0.19.2.tgz-meta/values.schema.json
-    apiVersion: v2
-    created: "2023-11-30T13:41:19.600505567Z"
-    description: A Helm chart for Giant Swarm's collection of open-source security
-      tools.
-    digest: e4b24f2077a314fd844862f125ad8f35de39e47724fe68314d45cdd7e4958c58
-    home: https://github.com/giantswarm/security-bundle
-    icon: https://s.giantswarm.io/app-icons/giantswarm/1/dark.svg
-    name: security-bundle
-    sources:
-    - https://github.com/giantswarm/security-bundle
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/security-bundle-0.19.2.tgz
-    version: 0.19.2
   security-profiles-operator:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -278878,24 +278455,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/starboard-exporter-0.7.6.tgz
     version: 0.7.6
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/starboard-exporter-0.7.5.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/starboard-exporter-0.7.5.tgz-meta/README.md
-      application.giantswarm.io/team: shield
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/starboard-exporter-0.7.5.tgz-meta/values.schema.json
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
-    appVersion: 0.7.5
-    created: "2023-12-06T15:59:11.963757573Z"
-    description: A Helm chart for starboard-exporter, which exposes Prometheus metrics
-      from Aqua VulnerabilityReport and other custom resources.
-    digest: 886280f9e68c8395e8d3ac80e7f02518ccc42797be8d2e467874b7aed22e60aa
-    home: https://github.com/giantswarm/starboard-exporter
-    icon: https://s.giantswarm.io/app-icons/prometheus/1/light.svg
-    name: starboard-exporter
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/starboard-exporter-0.7.5.tgz
-    version: 0.7.5
   strimzi-kafka-operator:
   - annotations:
       io.giantswarm.application.audience: all
@@ -290775,4 +290334,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-06T05:23:17.345273844Z"
+generated: "2026-12-07T06:05:43.132133469Z"
