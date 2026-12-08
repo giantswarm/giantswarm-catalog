@@ -8606,6 +8606,33 @@ entries:
           url: https://github.com/giantswarm/agent-mem-experiments/issues
       io.giantswarm.application.audience: giantswarm
       io.giantswarm.application.managed: "false"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/agent-mem-experiments-0.3.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/agent-mem-experiments/refs/tags/v0.3.0/README.md
+      io.giantswarm.application.team: honeybadger
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/agent-mem-experiments/refs/tags/v0.3.0/helm/agent-mem-experiments/values.schema.json
+    apiVersion: v2
+    appVersion: 0.3.0
+    created: "2026-12-08T10:55:04.436235971Z"
+    description: PoC of shared agent memory servers (agentmemory and Cartographer)
+      for Claude Code, Claude Desktop and Gemini. One component per release.
+    digest: efe8e74f317e850c1f023168e0d026f0835b556592e2551bbd20e1bbec2ab563
+    home: https://github.com/giantswarm/agent-mem-experiments
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    name: agent-mem-experiments
+    sources:
+    - https://github.com/giantswarm/agent-mem-experiments
+    - https://github.com/rohitg00/agentmemory
+    - https://github.com/BeppeTemp/cartographer
+    urls:
+    - https://giantswarm.github.io/giantswarm-catalog/agent-mem-experiments-0.3.0.tgz
+    version: 0.3.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/agent-mem-experiments/issues
+      io.giantswarm.application.audience: giantswarm
+      io.giantswarm.application.managed: "false"
       io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/agent-mem-experiments-0.2.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/agent-mem-experiments/refs/tags/v0.2.0/README.md
       io.giantswarm.application.team: honeybadger
@@ -291919,4 +291946,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-08T10:11:58.083545342Z"
+generated: "2026-12-08T10:55:04.434250231Z"

@@ -1,0 +1,12 @@
+annotations:
+  application.giantswarm.io/audience: giantswarm
+  application.giantswarm.io/managed: 'false'
+  application.giantswarm.io/team: honeybadger
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: "- name: Support\n  url: https://github.com/giantswarm/agent-mem-experiments/issues\n"
+chartApiVersion: v2
+chartFile: agent-mem-experiments-0.3.0.tgz
+dateCreated: '2026-12-08T10:55:01.089820Z'
+digest: efe8e74f317e850c1f023168e0d026f0835b556592e2551bbd20e1bbec2ab563
+home: https://github.com/giantswarm/agent-mem-experiments
+icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
