@@ -83510,6 +83510,36 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/cm-crossplane-resources-0.0.3.tgz
     version: 0.0.3
+  connector-manager:
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/connector-manager/issues
+      io.giantswarm.application.audience: all
+      io.giantswarm.application.managed: "false"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/connector-manager-0.1.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/connector-manager/refs/tags/v0.1.0/README.md
+      io.giantswarm.application.team: bumblebee
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/connector-manager/refs/tags/v0.1.0/helm/connector-manager/values.schema.json
+    apiVersion: v2
+    appVersion: 0.1.0
+    created: "2026-12-09T21:22:36.344748042Z"
+    description: The author of the connectors muster serves (muster MCPServers), as
+      the person who calls, live or through a pull request.
+    digest: 60dcccf0e7fb6f0daf32fbced46f1d211f414ad1930c350592cf922b5ddd773a
+    home: https://github.com/giantswarm/connector-manager
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    keywords:
+    - mcp
+    - muster
+    - agent-platform
+    name: connector-manager
+    sources:
+    - https://github.com/giantswarm/connector-manager
+    urls:
+    - https://giantswarm.github.io/giantswarm-catalog/connector-manager-0.1.0.tgz
+    version: 0.1.0
   coredns-app:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -294166,4 +294196,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-09T18:45:08.177920898Z"
+generated: "2026-12-09T21:22:36.343419505Z"
