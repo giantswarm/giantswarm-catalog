@@ -1,0 +1,12 @@
+annotations:
+  application.giantswarm.io/audience: all
+  application.giantswarm.io/managed: 'false'
+  application.giantswarm.io/team: bumblebee
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: "- name: Support\n  url: https://github.com/giantswarm/connector-manager/issues\n"
+chartApiVersion: v2
+chartFile: connector-manager-0.1.3.tgz
+dateCreated: '2026-12-10T05:18:25.828148Z'
+digest: 28abacfa2f11696f9b86f9ab1c43142f81b26bd82fa8ece0d0e1c4b23fe6e8c5
+home: https://github.com/giantswarm/connector-manager
+icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
