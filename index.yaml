@@ -273404,6 +273404,31 @@ entries:
           url: https://github.com/giantswarm/pagerduty-incident-proxy/issues
       io.giantswarm.application.audience: all
       io.giantswarm.application.managed: "false"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/pagerduty-incident-proxy-0.1.2.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/pagerduty-incident-proxy/refs/tags/v0.1.2/README.md
+      io.giantswarm.application.team: planeteers
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/pagerduty-incident-proxy/refs/tags/v0.1.2/helm/pagerduty-incident-proxy/values.schema.json
+    apiVersion: v2
+    appVersion: 0.1.2
+    created: "2026-12-10T15:13:44.576006587Z"
+    description: Proxy PagerDuty incident webhooks to management cluster endpoints
+    digest: 5021b51bc74d54c4fecfa6712b5d50be4e02ad1807453dca376c3656c5e5f4c0
+    home: https://github.com/giantswarm/pagerduty-incident-proxy
+    icon: https://s.giantswarm.io/app-icons/1/png/alfred-app-light.png
+    name: pagerduty-incident-proxy
+    sources:
+    - https://github.com/giantswarm/pagerduty-incident-proxy
+    type: application
+    urls:
+    - https://giantswarm.github.io/giantswarm-catalog/pagerduty-incident-proxy-0.1.2.tgz
+    version: 0.1.2
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/pagerduty-incident-proxy/issues
+      io.giantswarm.application.audience: all
+      io.giantswarm.application.managed: "false"
       io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/pagerduty-incident-proxy-0.1.1.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/pagerduty-incident-proxy/refs/tags/v0.1.1/README.md
       io.giantswarm.application.team: planeteers
@@ -295475,4 +295500,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-10T14:37:39.570164368Z"
+generated: "2026-12-10T15:13:44.574940009Z"
