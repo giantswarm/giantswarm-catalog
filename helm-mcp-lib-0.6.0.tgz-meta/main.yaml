@@ -1,0 +1,12 @@
+annotations:
+  application.giantswarm.io/audience: all
+  application.giantswarm.io/managed: 'false'
+  application.giantswarm.io/team: bumblebee
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: "- name: Support\n  url: https://github.com/giantswarm/helm-mcp-lib/issues\n"
+chartApiVersion: v2
+chartFile: helm-mcp-lib-0.6.0.tgz
+dateCreated: '2026-12-10T08:50:21.642515Z'
+digest: 005fa3323e31e914bf860b5ffaa61a6235ab66c3a7637b9cbea2ade20088591f
+home: https://github.com/giantswarm/helm-mcp-lib
+icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
