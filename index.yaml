@@ -126677,6 +126677,34 @@ entries:
       artifacthub.io/links: |
         - name: Support
           url: https://github.com/giantswarm/substrate-credential-providers/issues
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/google-access-token-credential-provider-0.3.12.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/substrate-credential-providers/refs/tags/v0.3.12/README.md
+      io.giantswarm.application.team: bumblebee
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/substrate-credential-providers/refs/tags/v0.3.12/helm/google-access-token-credential-provider/values.schema.json
+    apiVersion: v2
+    appVersion: 0.3.12
+    created: "2026-12-10T05:30:46.404295247Z"
+    description: Agent Substrate credential provider for the google-access-token.k8s.io
+      class, minting Google access tokens for Vertex AI from service account keys
+      held in Kubernetes Secrets
+    digest: 0448bc85f60820e89fef9cd33e45693574ae28c1e9b17605ece49e08b13b3b1c
+    home: https://github.com/giantswarm/substrate-credential-providers
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    maintainers:
+    - name: Giant Swarm
+      url: https://www.giantswarm.io
+    name: google-access-token-credential-provider
+    sources:
+    - https://github.com/giantswarm/substrate-credential-providers
+    type: application
+    urls:
+    - https://giantswarm.github.io/giantswarm-catalog/google-access-token-credential-provider-0.3.12.tgz
+    version: 0.3.12
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/substrate-credential-providers/issues
       io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/google-access-token-credential-provider-0.3.11.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/substrate-credential-providers/refs/tags/v0.3.11/README.md
       io.giantswarm.application.team: bumblebee
@@ -294931,4 +294959,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-10T05:22:23.850051271Z"
+generated: "2026-12-10T05:30:46.403265057Z"
