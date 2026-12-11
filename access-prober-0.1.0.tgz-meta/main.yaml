@@ -1,0 +1,12 @@
+annotations:
+  application.giantswarm.io/audience: giantswarm
+  application.giantswarm.io/managed: 'false'
+  application.giantswarm.io/team: shield
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: "- name: Support\n  url: https://github.com/giantswarm/access-prober/issues\n"
+chartApiVersion: v2
+chartFile: access-prober-0.1.0.tgz
+dateCreated: '2026-12-11T23:47:58.391438Z'
+digest: e3265423f8108d1fe8a6f4fba5052f5283f9b105696cbeee22dc886c55976069
+home: https://github.com/giantswarm/access-prober
+icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg

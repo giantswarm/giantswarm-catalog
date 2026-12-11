@@ -1,5 +1,36 @@
 apiVersion: v1
 entries:
+  access-prober:
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/access-prober/issues
+      io.giantswarm.application.audience: giantswarm
+      io.giantswarm.application.managed: "false"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/access-prober-0.1.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/access-prober/refs/tags/v0.1.0/README.md
+      io.giantswarm.application.team: shield
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/access-prober/refs/tags/v0.1.0/helm/access-prober/values.schema.json
+    apiVersion: v2
+    appVersion: 0.1.0
+    created: "2026-12-11T23:48:00.332802468Z"
+    description: Runs backend-neutral access checks against Kubernetes targets through
+      a Teleport driver sidecar per backend and exports the results as Prometheus
+      metrics.
+    digest: e3265423f8108d1fe8a6f4fba5052f5283f9b105696cbeee22dc886c55976069
+    home: https://github.com/giantswarm/access-prober
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    keywords:
+    - teleport
+    - access
+    - monitoring
+    name: access-prober
+    sources:
+    - https://github.com/giantswarm/access-prober
+    urls:
+    - https://giantswarm.github.io/giantswarm-catalog/access-prober-0.1.0.tgz
+    version: 0.1.0
   agent:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -296864,4 +296895,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-11T18:09:19.38111117Z"
+generated: "2026-12-11T23:48:00.331770304Z"
