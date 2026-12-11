@@ -1,0 +1,12 @@
+annotations:
+  application.giantswarm.io/audience: all
+  application.giantswarm.io/team: tenet
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/gpu-operator-app/issues\n"
+chartApiVersion: v2
+chartFile: gpu-operator-1.4.4.tgz
+dateCreated: '2026-12-11T08:53:21.357190Z'
+digest: 1651cef0d77c3270c0d78bd8413aa030bb8e67c97d01c920c4d6782f3e58e77c
+home: https://github.com/giantswarm/gpu-operator-app
+icon: https://s.giantswarm.io/app-icons/giantswarm/1/dark.svg
