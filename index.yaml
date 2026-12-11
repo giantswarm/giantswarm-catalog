@@ -48256,9 +48256,9 @@ entries:
       io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/agent-platform-mcps/refs/tags/v0.16.0/helm/agent-platform-mcps/values.schema.json
     apiVersion: v2
     appVersion: 0.16.0
-    created: "2026-12-11T12:58:36.729240193Z"
+    created: "2026-12-11T13:29:04.507951811Z"
     description: Chart to deploy MCPs for the Giant Swarm Agent Platform.
-    digest: 8ced7c3c32fa84a6495c091cef7ef775069993d6e3c290a8503806d819e31bb6
+    digest: 7dd50e78bdea209630c8db8dcc179a272d13ff17c5f910260ec055aa140d4008
     home: https://github.com/giantswarm/agent-platform-mcps
     icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
     name: agent-platform-mcps
@@ -296764,4 +296764,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-11T12:58:36.726370817Z"
+generated: "2026-12-11T13:29:04.505948076Z"
