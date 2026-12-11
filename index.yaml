@@ -221516,10 +221516,10 @@ entries:
       io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/muster/refs/tags/v5.76.3/helm/muster/values.schema.json
     apiVersion: v2
     appVersion: 5.76.3
-    created: "2026-12-11T12:41:27.308176868Z"
+    created: "2026-12-11T12:43:38.624850275Z"
     description: muster, the aggregating MCP server - one authenticated endpoint for
       every MCP server a platform runs, with MCPServer and Workflow custom resources
-    digest: 4861039ed44826a888c59939b0ac3eb4bbabb1cf2472b883b23c8f49f701e239
+    digest: 6f068ae233867f3b4a80273fd2203b2eb02e207b846c249da276211e9d205dfb
     home: https://github.com/giantswarm/muster
     icon: https://s.giantswarm.io/app-icons/muster/1/light.svg
     keywords:
@@ -296740,4 +296740,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-11T12:42:37.582870487Z"
+generated: "2026-12-11T12:43:38.615601396Z"
