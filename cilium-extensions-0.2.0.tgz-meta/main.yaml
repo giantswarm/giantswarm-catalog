@@ -1,0 +1,12 @@
+annotations:
+  application.giantswarm.io/audience: all
+  application.giantswarm.io/managed: 'false'
+  application.giantswarm.io/team: cabbage
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: "- name: Support\n  url: https://github.com/giantswarm/cilium-extensions/issues\n"
+chartApiVersion: v2
+chartFile: cilium-extensions-0.2.0.tgz
+dateCreated: '2026-12-17T20:01:49.605352Z'
+digest: 38baf274f0e2c96f69587b48fbd66d4e6d8fa0bc10490790405789961eafc89f
+home: https://github.com/giantswarm/cilium-extensions
+icon: https://s.giantswarm.io/app-icons/cilium/1/dark.svg
