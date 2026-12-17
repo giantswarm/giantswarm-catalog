@@ -8,6 +8,36 @@ entries:
           url: https://github.com/giantswarm/access-prober/issues
       io.giantswarm.application.audience: giantswarm
       io.giantswarm.application.managed: "false"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/access-prober-0.2.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/access-prober/refs/tags/v0.2.0/README.md
+      io.giantswarm.application.team: shield
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/access-prober/refs/tags/v0.2.0/helm/access-prober/values.schema.json
+    apiVersion: v2
+    appVersion: 0.2.0
+    created: "2026-12-17T17:40:03.149856724Z"
+    description: Runs backend-neutral access checks against Kubernetes targets through
+      a Teleport driver sidecar per backend and exports the results as Prometheus
+      metrics.
+    digest: 6f88657239a48a792c7ceefeefa2dbd100fc1c4269af084c960e7e640c324d45
+    home: https://github.com/giantswarm/access-prober
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    keywords:
+    - teleport
+    - access
+    - monitoring
+    name: access-prober
+    sources:
+    - https://github.com/giantswarm/access-prober
+    urls:
+    - https://giantswarm.github.io/giantswarm-catalog/access-prober-0.2.0.tgz
+    version: 0.2.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/access-prober/issues
+      io.giantswarm.application.audience: giantswarm
+      io.giantswarm.application.managed: "false"
       io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/access-prober-0.1.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/access-prober/refs/tags/v0.1.0/README.md
       io.giantswarm.application.team: shield
@@ -303038,4 +303068,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-17T15:51:36.509775178Z"
+generated: "2026-12-17T17:40:03.148320353Z"
