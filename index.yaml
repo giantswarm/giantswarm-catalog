@@ -135937,6 +135937,35 @@ entries:
           url: https://github.com/giantswarm/helm-mcp-lib/issues
       io.giantswarm.application.audience: all
       io.giantswarm.application.managed: "false"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/helm-mcp-lib-0.12.3.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/helm-mcp-lib/refs/tags/v0.12.3/README.md
+      io.giantswarm.application.team: bumblebee
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/helm-mcp-lib/refs/tags/v0.12.3/helm/helm-mcp-lib/values.schema.json
+    apiVersion: v2
+    created: "2026-12-17T11:45:15.908634179Z"
+    description: Library chart with the common setup of Giant Swarm MCP servers, such
+      as mcp-oauth's OAUTH_* environment and its secret files.
+    digest: fc59949738d4f458a9cc483322083af885d71c25f0a533a9b70b7a60a72566fd
+    home: https://github.com/giantswarm/helm-mcp-lib
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    keywords:
+    - mcp
+    - oauth
+    - library
+    name: helm-mcp-lib
+    sources:
+    - https://github.com/giantswarm/helm-mcp-lib
+    type: library
+    urls:
+    - https://giantswarm.github.io/giantswarm-catalog/helm-mcp-lib-0.12.3.tgz
+    version: 0.12.3
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/helm-mcp-lib/issues
+      io.giantswarm.application.audience: all
+      io.giantswarm.application.managed: "false"
       io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/helm-mcp-lib-0.12.2.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/helm-mcp-lib/refs/tags/v0.12.2/README.md
       io.giantswarm.application.team: bumblebee
@@ -302504,4 +302533,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-17T11:33:48.375478004Z"
+generated: "2026-12-17T11:45:15.905731895Z"
