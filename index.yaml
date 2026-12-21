@@ -86588,6 +86588,37 @@ entries:
           url: https://github.com/giantswarm/credential-api/issues
       io.giantswarm.application.audience: customers
       io.giantswarm.application.managed: "true"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/credential-api-0.10.1.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/credential-api/refs/tags/v0.10.1/README.md
+      io.giantswarm.application.team: bumblebee
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/credential-api/refs/tags/v0.10.1/helm/credential-api/values.schema.json
+    apiVersion: v2
+    appVersion: 0.10.1
+    created: "2026-12-21T01:50:57.559721347Z"
+    description: Person-bound credential submission and write-only Secret provisioning
+    digest: a0bc1c74e7872415edfdedda4e47b28539b10ea0d854057cb1dbb169ef9b9537
+    home: https://github.com/giantswarm/credential-api
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    keywords:
+    - credentials
+    - agent-platform
+    maintainers:
+    - email: team-bumblebee@giantswarm.io
+      name: Giant Swarm
+    name: credential-api
+    sources:
+    - https://github.com/giantswarm/credential-api
+    type: application
+    urls:
+    - https://giantswarm.github.io/giantswarm-catalog/credential-api-0.10.1.tgz
+    version: 0.10.1
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/credential-api/issues
+      io.giantswarm.application.audience: customers
+      io.giantswarm.application.managed: "true"
       io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/credential-api-0.10.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/credential-api/refs/tags/v0.10.0/README.md
       io.giantswarm.application.team: bumblebee
@@ -304725,4 +304756,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-21T01:38:24.321706299Z"
+generated: "2026-12-21T01:50:57.55880438Z"
