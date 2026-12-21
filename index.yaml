@@ -64954,22 +64954,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/aws-efs-csi-driver-1.2.2.tgz
     version: 1.2.2
-  - annotations:
-      application.giantswarm.io/team: phoenix
-    apiVersion: v1
-    appVersion: 1.5.7
-    created: "2023-12-20T15:51:20.336985581Z"
-    description: A Helm chart for AWS EFS CSI Driver
-    digest: 3f703fdf80824676e94166856543d7f0c58eac7365f10380c08cddcfdec6a9f2
-    home: https://github.com/giantswarm/aws-efs-csi-driver
-    icon: https://s.giantswarm.io/app-icons/aws/1/dark.svg
-    kubeVersion: '>=1.17.0-0'
-    name: aws-efs-csi-driver
-    sources:
-    - https://raw.githubusercontent.com/giantswarm/aws-efs-csi-driver/v1.2.1/README.md
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/aws-efs-csi-driver-1.2.1.tgz
-    version: 1.2.1
   aws-efs-csi-driver-bundle:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -78090,29 +78074,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/cert-manager-app-3.7.0.tgz
     version: 3.7.0
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/cert-manager-app-2.25.3.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/cert-manager-app-2.25.3.tgz-meta/README.md
-      application.giantswarm.io/team: team-bigmac
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/cert-manager-app-2.25.3.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 1.12.4
-    created: "2023-12-15T12:08:15.266121325Z"
-    dependencies:
-    - name: cert-manager-giantswarm-clusterissuer
-      repository: ""
-      version: 1.2.0
-    description: Simplifies the process of obtaining, renewing and using certificates.
-    digest: 0de891e5954fab850fdf1a11d3cfbb9b1935e570e16dbf3bda5b38c3f3fb332c
-    home: https://github.com/giantswarm/cert-manager-app
-    icon: https://s.giantswarm.io/app-icons/cert-manager/1/light.svg
-    kubeVersion: '>=1.20.0-0'
-    name: cert-manager-app
-    sources:
-    - https://github.com/cert-manager/cert-manager
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/cert-manager-app-2.25.3.tgz
-    version: 2.25.3
   cert-manager-bundle:
   - annotations:
       application.giantswarm.io/app-type: bundle
@@ -98048,43 +98009,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/dex-app-1.42.5.tgz
     version: 1.42.5
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/dex-app-1.42.4.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/dex-app-1.42.4.tgz-meta/README.md
-      application.giantswarm.io/team: bigmac
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/dex-app-1.42.4.tgz-meta/values.schema.json
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v2
-    appVersion: 1.42.4
-    created: "2023-12-20T16:29:46.99345383Z"
-    description: OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable
-      connectors
-    digest: c1fa011f6f4abc0d3f6ee4896c126cbc83d0acc219ba3407dcdea4cecb1b1a04
-    home: https://github.com/giantswarm/dex-app
-    icon: https://s.giantswarm.io/app-icons/dex/2/icon_light.svg
-    keywords:
-    - authentication
-    - oidc
-    maintainers:
-    - email: Kevin.Fox@pnnl.gov
-      name: kfox1111
-    - email: shane.starcher@gmail.com
-      name: sstarcher
-    - email: pete.brown@powerhrg.com
-      name: rendhalver
-    - email: vi7alya@gmail.com
-      name: vi7
-    - email: aaron@roydhouse.com
-      name: Aaron Roydhouse
-    - email: nbadger@mintel.com
-      name: Nick Badger
-    name: dex-app
-    sources:
-    - https://github.com/dexidp/dex/
-    - https://github.com/mintel/dex-k8s-authenticator
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/dex-app-1.42.4.tgz
-    version: 1.42.4
   dicebear:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -100062,112 +99986,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/external-dns-app-3.1.0.tgz
     version: 3.1.0
-  external-dns-bundle:
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.6.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.6.tgz-meta/README.md
-      application.giantswarm.io/team: phoenix
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.6.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 0.0.1
-    created: "2023-12-15T13:01:18.958872774Z"
-    description: External DNS Bundle with crossplane resources
-    digest: 09a034c11d7796931242a6a05b99004ca69b2e57fbac8505433bd4abba98daba
-    home: https://github.com/giantswarm/external-dns-bundle
-    name: external-dns-bundle
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.6.tgz
-    version: 0.1.6
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.5.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.5.tgz-meta/README.md
-      application.giantswarm.io/team: phoenix
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.5.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 0.0.1
-    created: "2023-12-15T12:25:20.498889364Z"
-    description: External DNS Bundle with crossplane resources
-    digest: 7072c6da37af790c67a2c374f08c16838e3751fc0f12d2519def11000b296061
-    home: https://github.com/giantswarm/external-dns-bundle
-    name: external-dns-bundle
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.5.tgz
-    version: 0.1.5
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.4.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.4.tgz-meta/README.md
-      application.giantswarm.io/team: phoenix
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.4.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 0.0.1
-    created: "2023-12-15T12:20:26.133429312Z"
-    description: External DNS Bundle with crossplane resources
-    digest: 1771ebb47ff8e16b1204f8cb6291dbef9e62205e5ca65cf21276899e09f99e1e
-    home: https://github.com/giantswarm/external-dns-bundle
-    name: external-dns-bundle
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.4.tgz
-    version: 0.1.4
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.3.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.3.tgz-meta/README.md
-      application.giantswarm.io/team: phoenix
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.3.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 0.0.1
-    created: "2023-12-15T12:09:47.349518605Z"
-    description: External DNS Bundle with crossplane resources
-    digest: d24476b7a6e1f63e35d929e900cc64a6188e1aa950f1d02a04e76192148e7025
-    home: https://github.com/giantswarm/external-dns-bundle
-    name: external-dns-bundle
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.3.tgz
-    version: 0.1.3
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.2.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.2.tgz-meta/README.md
-      application.giantswarm.io/team: phoenix
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.2.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 0.0.1
-    created: "2023-12-15T11:46:22.709297887Z"
-    description: External DNS Bundle with crossplane resources
-    digest: e3a84b24f3a1b1d3069a0e6de3f8d05fff971ff3a4ed57ca0c879506b6c6837d
-    home: https://github.com/giantswarm/external-dns-bundle
-    name: external-dns-bundle
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.2.tgz
-    version: 0.1.2
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.1.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.1.tgz-meta/README.md
-      application.giantswarm.io/team: phoenix
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.1.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 0.0.1
-    created: "2023-12-15T11:37:51.786239206Z"
-    description: External DNS Bundle with crossplane resources
-    digest: f61d3800f9a996a68f634f9b7afc3c60193a4d061b3f7f91eff84d48fdc077ac
-    home: https://github.com/giantswarm/external-dns-bundle
-    name: external-dns-bundle
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.1.tgz
-    version: 0.1.1
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.0.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.0.tgz-meta/README.md
-      application.giantswarm.io/team: phoenix
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.0.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 0.0.1
-    created: "2023-12-15T08:25:49.992371422Z"
-    description: External DNS Bundle with crossplane resources
-    digest: 8a33c2d4bf3c7c0849c8ad6a6b429a2f6cd2a11b920480b619fd25043ff13ced
-    home: https://github.com/giantswarm/external-dns-bundle
-    name: external-dns-bundle
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/external-dns-bundle-0.1.0.tgz
-    version: 0.1.0
   external-dns-crossplane-resources:
   - annotations:
       application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.6.tgz-meta/main.yaml
@@ -100187,108 +100005,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.6.tgz
     version: 0.1.6
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.5.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.5.tgz-meta/README.md
-      application.giantswarm.io/team: phoenix
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.5.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 0.0.1
-    created: "2023-12-15T12:25:16.589673829Z"
-    description: Crossplane Resources for External DNS
-    digest: 185b366fe5e6f697e7e8865609a9848e2abcb9e8f22b401d0c19c74475cf36d3
-    home: https://github.com/giantswarm/external-dns-crossplane-resources
-    name: external-dns-crossplane-resources
-    sources:
-    - https://github.com/giantswarm/external-dns-crossplane-resources
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.5.tgz
-    version: 0.1.5
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.4.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.4.tgz-meta/README.md
-      application.giantswarm.io/team: phoenix
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.4.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 0.0.1
-    created: "2023-12-15T12:08:31.484522538Z"
-    description: Crossplane Resources for External DNS
-    digest: a55dd8e00487f560c019ab63fc7a62ee304f0870799b4d190a4c1e011bd640a4
-    home: https://github.com/giantswarm/external-dns-crossplane-resources
-    name: external-dns-crossplane-resources
-    sources:
-    - https://github.com/giantswarm/external-dns-crossplane-resources
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.4.tgz
-    version: 0.1.4
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.3.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.3.tgz-meta/README.md
-      application.giantswarm.io/team: phoenix
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.3.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 0.0.1
-    created: "2023-12-15T11:36:18.10492266Z"
-    description: Crossplane Resources for External DNS
-    digest: 97b0957d7714ccd31860bdf5b86e51271802d0a837b554afc984a9ade995db31
-    home: https://github.com/giantswarm/external-dns-crossplane-resources
-    name: external-dns-crossplane-resources
-    sources:
-    - https://github.com/giantswarm/external-dns-crossplane-resources
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.3.tgz
-    version: 0.1.3
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.2.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.2.tgz-meta/README.md
-      application.giantswarm.io/team: phoenix
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.2.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 0.0.1
-    created: "2023-12-15T11:16:52.626028832Z"
-    description: Crossplane Resources for External DNS
-    digest: 5237580b485c413ec5a35936787edc275289bfbed4b849670cbfadd0c97679b2
-    home: https://github.com/giantswarm/external-dns-crossplane-resources
-    name: external-dns-crossplane-resources
-    sources:
-    - https://github.com/giantswarm/external-dns-crossplane-resources
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.2.tgz
-    version: 0.1.2
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.1.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.1.tgz-meta/README.md
-      application.giantswarm.io/team: phoenix
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.1.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 0.0.1
-    created: "2023-12-15T11:07:08.494880714Z"
-    description: Crossplane Resources for External DNS
-    digest: ee97ab1aedbb0ec38c0f2543d613a9d76c2d567d3b53be884eecbb5f9c7f6ddc
-    home: https://github.com/giantswarm/external-dns-crossplane-resources
-    name: external-dns-crossplane-resources
-    sources:
-    - https://github.com/giantswarm/external-dns-crossplane-resources
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.1.tgz
-    version: 0.1.1
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.0.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.0.tgz-meta/README.md
-      application.giantswarm.io/team: phoenix
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.0.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 0.0.1
-    created: "2023-12-15T07:59:36.393501282Z"
-    description: Crossplane Resources for External DNS
-    digest: 7eae45faf9dff1dc3fc67c2687da5480c9f767b376e6efa97458ecaa16473292
-    home: https://github.com/giantswarm/external-dns-crossplane-resources
-    name: external-dns-crossplane-resources
-    sources:
-    - https://github.com/giantswarm/external-dns-crossplane-resources
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/external-dns-crossplane-resources-0.1.0.tgz
-    version: 0.1.0
   external-secrets:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -100931,28 +100647,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/external-secrets-0.8.2.tgz
     version: 0.8.2
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/external-secrets-0.8.1.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/external-secrets-0.8.1.tgz-meta/README.md
-      application.giantswarm.io/team: honeybadger
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/external-secrets-0.8.1.tgz-meta/values.schema.json
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v2
-    appVersion: v0.8.3
-    created: "2023-12-20T15:36:27.572484076Z"
-    description: External secret management for Kubernetes
-    digest: 15b2b7618c5b3d90b845b33a84ed646301335679607875876582e64b3be56187
-    home: https://github.com/giantswarm/external-secrets
-    icon: https://s.giantswarm.io/app-icons/external-secrets/1/light.svg
-    keywords:
-    - kubernetes-external-secrets
-    - secrets
-    kubeVersion: '>= 1.19.0-0'
-    name: external-secrets
-    type: application
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/external-secrets-0.8.1.tgz
-    version: 0.8.1
   falco:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -101557,39 +101251,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/falco-0.7.2.tgz
     version: 0.7.2
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/falco-0.7.1.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/falco-0.7.1.tgz-meta/README.md
-      application.giantswarm.io/team: shield
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/falco-0.7.1.tgz-meta/values.schema.json
-      config.giantswarm.io/version: 1.x.x
-      ui.giantswarm.io/logo: https://s.giantswarm.io/app-icons/falco/2/logo_dark.svg
-    apiVersion: v2
-    appVersion: 0.35.1
-    created: "2023-12-14T12:41:33.511478283Z"
-    dependencies:
-    - name: falco
-      repository: ""
-      version: 3.8.1
-    - name: falco-exporter
-      repository: ""
-      version: 0.9.7
-    - name: falcosidekick
-      repository: ""
-      version: 0.7.5
-    description: A Helm chart for falco
-    digest: 41899ceca543fc2224b0527f30fdaaefabd6c9293bed7d4a64d24fc25d53308c
-    home: https://github.com/giantswarm/falco-app
-    icon: https://s.giantswarm.io/app-icons/falco/2/icon_dark.svg
-    maintainers:
-    - name: Giant Swarm applications team
-      url: https://github.com/giantswarm/falco-app
-    name: falco
-    sources:
-    - https://github.com/giantswarm/falco-app
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/falco-0.7.1.tgz
-    version: 0.7.1
   fluent-logshipping-app:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -101898,38 +101559,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/fluent-logshipping-app-3.1.2.tgz
     version: 3.1.2
-  - annotations:
-      application.giantswarm.io/team: atlas
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
-    appVersion: 2.2.0
-    created: "2023-12-20T15:30:39.11754194Z"
-    description: The Log Shipping App forwards cluster logs to storage backends
-    digest: ac1fb0d308bc0c733ee1bb2d982fe5b94537371fed9fe7a4b355b5f41f7aaf8a
-    home: https://github.com/giantswarm/fluent-logshipping-app
-    icon: https://s.giantswarm.io/app-icons/1/png/fluent-logshipping-app-light.png
-    name: fluent-logshipping-app
-    sources:
-    - https://github.com/giantswarm/fluent-logshipping-app
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/fluent-logshipping-app-3.1.1.tgz
-    version: 3.1.1
-  - annotations:
-      application.giantswarm.io/team: atlas
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
-    appVersion: 2.2.0
-    created: "2023-12-19T09:32:32.282787885Z"
-    description: The Log Shipping App forwards cluster logs to storage backends
-    digest: 7fa9817ce02cfd8bdb370a0681ead98fc0fee8289321d575c286da80cf82efc1
-    home: https://github.com/giantswarm/fluent-logshipping-app
-    icon: https://s.giantswarm.io/app-icons/1/png/fluent-logshipping-app-light.png
-    name: fluent-logshipping-app
-    sources:
-    - https://github.com/giantswarm/fluent-logshipping-app
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/fluent-logshipping-app-3.1.0.tgz
-    version: 3.1.0
   flux-app:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -136253,33 +135882,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/grafana-2.8.0.tgz
     version: 2.8.0
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/grafana-2.7.1.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/grafana-2.7.1.tgz-meta/README.md
-      application.giantswarm.io/team: atlas
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/grafana-2.7.1.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 10.2.2
-    created: "2023-12-20T16:12:12.471531359Z"
-    dependencies:
-    - name: grafana
-      repository: https://grafana.github.io/helm-charts
-      version: 7.0.11
-    description: The leading tool for querying and visualizing time series and metrics.
-    digest: 5434894374c2ff2187f315ad9df902bb89dd5516df0600cd03b867d188c31412
-    home: https://github.com/giantswarm/grafana-app
-    icon: https://s.giantswarm.io/app-icons/grafana/1/light.svg
-    kubeVersion: ^1.8.0-0
-    maintainers:
-    - email: team-atlas@giantswarm.io
-      name: giantswarm/team-atlas
-    name: grafana
-    sources:
-    - https://github.com/grafana/helm-charts/tree/main/charts/grafana
-    type: application
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/grafana-2.7.1.tgz
-    version: 2.7.1
   grafana-agent:
   - annotations:
       application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/grafana-agent-0.4.6.tgz-meta/main.yaml
@@ -136486,31 +136088,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/grafana-agent-0.3.2.tgz
     version: 0.3.2
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/grafana-agent-0.3.1.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/grafana-agent-0.3.1.tgz-meta/README.md
-      application.giantswarm.io/team: atlas
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/grafana-agent-0.3.1.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: v0.37.0
-    created: "2023-12-20T16:13:03.511327938Z"
-    dependencies:
-    - name: grafana-agent
-      repository: https://grafana.github.io/helm-charts
-      version: 0.27.0
-    description: Giant Swarm's Grafana Agent Deployment
-    digest: b49dce844cd285915ca8749ac75006e43a59f46cf021c30a1eb80910445be33a
-    home: https://github.com/giantswarm/grafana-agent-app
-    icon: https://s.giantswarm.io/app-icons/grafana/1/light.svg
-    maintainers:
-    - email: team-atlas@giantswarm.io
-      name: giantswarm/team-atlas
-    name: grafana-agent
-    sources:
-    - https://github.com/grafana/agent/tree/main/operations/helm/charts/grafana-agent
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/grafana-agent-0.3.1.tgz
-    version: 0.3.1
   hello-world:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -141305,30 +140882,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/ingress-nginx-3.4.2.tgz
     version: 3.4.2
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/ingress-nginx-3.4.1.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/ingress-nginx-3.4.1.tgz-meta/README.md
-      application.giantswarm.io/team: team-cabbage
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/ingress-nginx-3.4.1.tgz-meta/values.schema.json
-      ui.giantswarm.io/logo: https://s.giantswarm.io/app-icons/ingress-nginx/2/logo_dark.svg
-    apiVersion: v2
-    appVersion: 1.9.4
-    created: "2023-12-15T16:46:04.295036694Z"
-    description: Ingress controller for Kubernetes using NGINX as a reverse proxy
-      and load balancer
-    digest: 595b02b74cf00669eb5f23f043ebb462dc617ccd24d13c3d13c57d891a9e003f
-    home: https://github.com/giantswarm/ingress-nginx-app
-    icon: https://s.giantswarm.io/app-icons/ingress-nginx/2/icon_dark.svg
-    keywords:
-    - ingress
-    - nginx
-    kubeVersion: '>=1.20.0-0'
-    name: ingress-nginx
-    sources:
-    - https://github.com/kubernetes/ingress-nginx
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/ingress-nginx-3.4.1.tgz
-    version: 3.4.1
   inspektor-gadget:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -289873,26 +289426,6 @@ entries:
   - annotations:
       application.giantswarm.io/app-type: bundle
       application.giantswarm.io/in-cluster-app: "true"
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/security-bundle-1.5.0.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/security-bundle-1.5.0.tgz-meta/README.md
-      application.giantswarm.io/team: shield
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/security-bundle-1.5.0.tgz-meta/values.schema.json
-    apiVersion: v2
-    created: "2023-12-19T15:24:33.446052332Z"
-    description: A Helm chart for Giant Swarm's collection of open-source security
-      tools.
-    digest: 32f867c8b77dfab7a706d73749b735d12dd02ed60192cac3e25335e1d2d6ff92
-    home: https://github.com/giantswarm/security-bundle
-    icon: https://s.giantswarm.io/app-icons/giantswarm/1/dark.svg
-    name: security-bundle
-    sources:
-    - https://github.com/giantswarm/security-bundle
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/security-bundle-1.5.0.tgz
-    version: 1.5.0
-  - annotations:
-      application.giantswarm.io/app-type: bundle
-      application.giantswarm.io/in-cluster-app: "true"
       application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/security-bundle-0.21.0.tgz-meta/main.yaml
       application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/security-bundle-0.21.0.tgz-meta/README.md
       application.giantswarm.io/team: shield
@@ -289930,26 +289463,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/security-bundle-0.20.1.tgz
     version: 0.20.1
-  - annotations:
-      application.giantswarm.io/app-type: bundle
-      application.giantswarm.io/in-cluster-app: "true"
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/security-bundle-0.20.0.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/security-bundle-0.20.0.tgz-meta/README.md
-      application.giantswarm.io/team: shield
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/security-bundle-0.20.0.tgz-meta/values.schema.json
-    apiVersion: v2
-    created: "2023-12-19T15:12:48.741125037Z"
-    description: A Helm chart for Giant Swarm's collection of open-source security
-      tools.
-    digest: 4b3ba815d5b783c21d48cab25dbc2062490fcef0da827b0fc420fe9d52f124a9
-    home: https://github.com/giantswarm/security-bundle
-    icon: https://s.giantswarm.io/app-icons/giantswarm/1/dark.svg
-    name: security-bundle
-    sources:
-    - https://github.com/giantswarm/security-bundle
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/security-bundle-0.20.0.tgz
-    version: 0.20.0
   security-profiles-operator:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -291595,24 +291108,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/starboard-exporter-0.7.8.tgz
     version: 0.7.8
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/starboard-exporter-0.7.7.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/starboard-exporter-0.7.7.tgz-meta/README.md
-      application.giantswarm.io/team: shield
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/starboard-exporter-0.7.7.tgz-meta/values.schema.json
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v1
-    appVersion: 0.7.7
-    created: "2023-12-19T12:10:03.581511919Z"
-    description: A Helm chart for starboard-exporter, which exposes Prometheus metrics
-      from Aqua VulnerabilityReport and other custom resources.
-    digest: 907ef4bee163ab75d3466848ee9b3aafab4861b30319ec6b202a489c4be70217
-    home: https://github.com/giantswarm/starboard-exporter
-    icon: https://s.giantswarm.io/app-icons/prometheus/1/light.svg
-    name: starboard-exporter
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/starboard-exporter-0.7.7.tgz
-    version: 0.7.7
   strimzi-kafka-operator:
   - annotations:
       io.giantswarm.application.audience: all
@@ -292363,35 +291858,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/teleport-tbot-0.0.1.tgz
     version: 0.0.1
-  tempo:
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/tempo-0.1.2.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/tempo-0.1.2.tgz-meta/README.md
-      application.giantswarm.io/team: atlas
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/tempo-0.1.2.tgz-meta/values.schema.json
-    apiVersion: v2
-    appVersion: 2.2.3
-    created: "2023-12-19T13:14:42.853229Z"
-    dependencies:
-    - alias: tempo
-      condition: tempo.enabled
-      name: tempo-distributed
-      repository: https://grafana.github.io/helm-charts
-      version: 1.7.3
-    description: Helm chart for Grafana Tempo in microservice mode
-    digest: 3a4925bdcb42510c04734d727f42ff303c440396d1830b8f9cfb55d79e69ef6b
-    home: https://github.com/giantswarm/tempo-app
-    maintainers:
-    - email: team-atlas@giantswarm.io
-      name: giantswarm/team-atlas
-    name: tempo
-    sources:
-    - https://github.com/giantswarm/tempo-app
-    - https://github.com/grafana/helm-charts/blob/main/charts/tempo-distributed
-    type: application
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/tempo-0.1.2.tgz
-    version: 0.1.2
   toolchain-manager:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -295165,33 +294631,6 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/trivy-operator-0.6.0.tgz
     version: 0.6.0
-  - annotations:
-      application.giantswarm.io/metadata: https://giantswarm.github.io/giantswarm-catalog/trivy-operator-0.5.1.tgz-meta/main.yaml
-      application.giantswarm.io/readme: https://giantswarm.github.io/giantswarm-catalog/trivy-operator-0.5.1.tgz-meta/README.md
-      application.giantswarm.io/team: shield
-      application.giantswarm.io/values-schema: https://giantswarm.github.io/giantswarm-catalog/trivy-operator-0.5.1.tgz-meta/values.schema.json
-      config.giantswarm.io/version: 1.x.x
-    apiVersion: v2
-    appVersion: 0.13.2
-    created: "2023-12-18T10:01:36.875962881Z"
-    dependencies:
-    - name: trivy-operator
-      repository: ""
-      version: 0.18.3
-    description: A Giant Swarm App for trivy-operator, the cluster security tool from
-      Aqua Security.
-    digest: 1ab53527914a7b44e513a3c62345620ac927fe2fe9547c6f1f753693db2225c3
-    home: https://github.com/giantswarm/trivy-operator-app
-    icon: https://s.giantswarm.io/app-icons/trivy/1/light.svg
-    maintainers:
-    - name: Giant Swarm applications team
-      url: https://github.com/giantswarm/trivy-operator-app
-    name: trivy-operator
-    sources:
-    - https://github.com/aquasecurity/trivy-operator
-    urls:
-    - https://giantswarm.github.io/giantswarm-catalog/trivy-operator-0.5.1.tgz
-    version: 0.5.1
   valkey:
   - annotations:
       artifacthub.io/license: Apache-2.0
@@ -305178,4 +304617,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-21T05:35:48.132275698Z"
+generated: "2026-12-21T06:04:47.237641497Z"
