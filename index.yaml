@@ -85842,6 +85842,39 @@ entries:
           url: https://github.com/giantswarm/connector-manager/issues
       io.giantswarm.application.audience: all
       io.giantswarm.application.managed: "false"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/connector-manager-0.6.1.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/connector-manager/refs/tags/v0.6.1/README.md
+      io.giantswarm.application.team: bumblebee
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/connector-manager/refs/tags/v0.6.1/helm/connector-manager/values.schema.json
+    apiVersion: v2
+    appVersion: 0.6.1
+    created: "2026-12-22T02:19:22.209570199Z"
+    dependencies:
+    - name: helm-mcp-lib
+      repository: oci://gsoci.azurecr.io/charts/giantswarm
+      version: 0.14.1
+    description: The author of the connectors muster serves (muster MCPServers), as
+      the person who calls, live or through a pull request.
+    digest: 7a240061d2c2f7fd89042346196790e246051e53846ee4a350d79bf400b39fe8
+    home: https://github.com/giantswarm/connector-manager
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    keywords:
+    - mcp
+    - muster
+    - agent-platform
+    name: connector-manager
+    sources:
+    - https://github.com/giantswarm/connector-manager
+    urls:
+    - https://giantswarm.github.io/giantswarm-catalog/connector-manager-0.6.1.tgz
+    version: 0.6.1
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/connector-manager/issues
+      io.giantswarm.application.audience: all
+      io.giantswarm.application.managed: "false"
       io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/connector-manager-0.6.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/connector-manager/refs/tags/v0.6.0/README.md
       io.giantswarm.application.team: bumblebee
@@ -305617,4 +305650,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-22T01:55:27.857871807Z"
+generated: "2026-12-22T02:19:22.206022598Z"
