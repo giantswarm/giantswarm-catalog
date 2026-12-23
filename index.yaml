@@ -153138,6 +153138,30 @@ entries:
           url: https://github.com/giantswarm/kepler-collector/issues
       io.giantswarm.application.audience: giantswarm
       io.giantswarm.application.managed: "false"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/kepler-investigator-0.15.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/kepler-collector/refs/tags/v0.15.0/README.md
+      io.giantswarm.application.team: tenet
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/kepler-collector/refs/tags/v0.15.0/helm/kepler-investigator/values.schema.json
+    apiVersion: v2
+    appVersion: 0.15.0
+    created: "2026-12-23T11:26:37.074638706Z"
+    description: Receives Tekton failure triggers and posts investigation replies
+      in
+    digest: 51897e8fd16cef556fdf9bbbc0409fc41501103c0789c5297efb3c0d7d9f7876
+    home: https://github.com/giantswarm/kepler-collector
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    name: kepler-investigator
+    type: application
+    urls:
+    - https://giantswarm.github.io/giantswarm-catalog/kepler-investigator-0.15.0.tgz
+    version: 0.15.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/kepler-collector/issues
+      io.giantswarm.application.audience: giantswarm
+      io.giantswarm.application.managed: "false"
       io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/kepler-investigator-0.14.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/kepler-collector/refs/tags/v0.14.0/README.md
       io.giantswarm.application.team: tenet
@@ -307537,4 +307561,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-23T11:25:18.242729506Z"
+generated: "2026-12-23T11:26:37.073307006Z"
