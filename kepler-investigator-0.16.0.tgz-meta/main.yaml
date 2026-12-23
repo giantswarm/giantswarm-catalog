@@ -1,0 +1,13 @@
+annotations:
+  application.giantswarm.io/audience: giantswarm
+  application.giantswarm.io/managed: 'false'
+  application.giantswarm.io/team: tenet
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/kepler-collector/issues\n"
+chartApiVersion: v2
+chartFile: kepler-investigator-0.16.0.tgz
+dateCreated: '2026-12-23T13:11:10.908640Z'
+digest: 9b63c7941886e6522ba5a7f6cddcf803ac0f7a5e4cc89fc8fe54adbd4c9a1e6a
+home: https://github.com/giantswarm/kepler-collector
+icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
