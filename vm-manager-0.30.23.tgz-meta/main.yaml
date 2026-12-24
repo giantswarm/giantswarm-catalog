@@ -1,0 +1,13 @@
+annotations:
+  application.giantswarm.io/audience: customers
+  application.giantswarm.io/managed: 'true'
+  application.giantswarm.io/team: bumblebee
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: !!python/object/new:app_build_suite.build_steps.helm_consts.BlockLiteralStr
+  - "- name: Support\n  url: https://github.com/giantswarm/vm-manager/issues\n"
+chartApiVersion: v2
+chartFile: vm-manager-0.30.23.tgz
+dateCreated: '2026-12-24T05:17:14.912149Z'
+digest: c006a0a114d0723695f904d3960f37388dbf5ff81cc7893c62e9914f5d7d67af
+home: https://github.com/giantswarm/vm-manager
+icon: https://s.giantswarm.io/app-icons/vm-manager/1/light.svg
