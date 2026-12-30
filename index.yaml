@@ -209195,6 +209195,33 @@ entries:
           url: https://github.com/giantswarm/mcp-observability-platform/issues
       io.giantswarm.application.audience: giantswarm
       io.giantswarm.application.managed: "true"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/mcp-observability-platform-0.7.0.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/mcp-observability-platform/refs/tags/v0.7.0/README.md
+      io.giantswarm.application.team: atlas
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/mcp-observability-platform/refs/tags/v0.7.0/helm/mcp-observability-platform/values.schema.json
+    apiVersion: v2
+    appVersion: 0.7.0
+    created: "2026-12-30T15:48:36.386319402Z"
+    description: Giant Swarm observability-platform MCP server
+    digest: 7ea08fa2f679487c60fe9632e9e161e65861aa0ad495eb99d29e6baa69ef3572
+    home: https://github.com/giantswarm/mcp-observability-platform
+    icon: https://s.giantswarm.io/app-icons/giantswarm/1/light.svg
+    kubeVersion: '>=1.27.0-0'
+    maintainers:
+    - name: Giant Swarm
+      url: https://giantswarm.io
+    name: mcp-observability-platform
+    type: application
+    urls:
+    - https://giantswarm.github.io/giantswarm-catalog/mcp-observability-platform-0.7.0.tgz
+    version: 0.7.0
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/mcp-observability-platform/issues
+      io.giantswarm.application.audience: giantswarm
+      io.giantswarm.application.managed: "true"
       io.giantswarm.application.metadata: https://giantswarm.github.io/giantswarm-catalog/mcp-observability-platform-0.6.0.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/mcp-observability-platform/refs/tags/v0.6.0/README.md
       io.giantswarm.application.team: atlas
@@ -309088,4 +309115,4 @@ entries:
     urls:
     - https://giantswarm.github.io/giantswarm-catalog/zot-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-30T14:35:27.030759343Z"
+generated: "2026-12-30T15:48:36.38254604Z"
